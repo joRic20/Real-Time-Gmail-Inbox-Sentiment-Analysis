@@ -1,0 +1,6 @@
+
+# secrets
+credentials.json
+token.pickle
+token.json
+.env
